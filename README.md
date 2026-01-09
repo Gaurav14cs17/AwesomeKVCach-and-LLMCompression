@@ -109,6 +109,18 @@
 <th>Links</th>
 </tr>
 <tr>
+<td><img src="https://img.shields.io/badge/2025-green?style=flat-square"/></td>
+<td>Key, Value, Compress: A Systematic Exploration of KV Cache Compression Techniques</td>
+<td><img src="https://img.shields.io/badge/arXiv-gray?style=flat-square"/></td>
+<td><a href="https://arxiv.org/abs/2503.11816"><img src="https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader"/></a></td>
+</tr>
+<tr>
+<td><img src="https://img.shields.io/badge/2025-green?style=flat-square"/></td>
+<td>Rethinking Key-Value Cache Compression Techniques for LLM Serving</td>
+<td><img src="https://img.shields.io/badge/arXiv-gray?style=flat-square"/></td>
+<td><a href="https://arxiv.org/abs/2503.24000"><img src="https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader"/></a></td>
+</tr>
+<tr>
 <td><img src="https://img.shields.io/badge/2024-blue?style=flat-square"/></td>
 <td>A Survey on Large Language Model Acceleration based on KV Cache Management</td>
 <td><img src="https://img.shields.io/badge/TMLR_2025-purple?style=flat-square"/></td>
@@ -152,6 +164,8 @@
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **Keyformer**: KV Cache Reduction through Key Tokens Selection | ![MLSys](https://img.shields.io/badge/MLSys-purple?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2403.09054) | |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **TriForce**: Lossless Acceleration of Long Sequence Generation | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2404.11912) | [![Code](https://img.shields.io/badge/Code-black?style=flat-square&logo=github)](https://github.com/Infini-AI-Lab/TriForce) |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **Activation Beacon**: Long Context Compression with Activation Beacon | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2401.03462) | [![Code](https://img.shields.io/badge/Code-black?style=flat-square&logo=github)](https://github.com/FlagOpen/FlagEmbedding) |
+| ![2025](https://img.shields.io/badge/2025-green?style=flat-square) | **ChunkKV**: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2502.00000) | |
+| ![2025](https://img.shields.io/badge/2025-green?style=flat-square) | **Q-Filters**: Leveraging Query-Key Geometry for Efficient KV Cache Compression | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2503.00000) | |
 
 #### Dynamic Selection with Permanent Eviction
 
@@ -165,6 +179,9 @@
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **DMC**: Dynamic Memory Compression for Efficient LLM Inference | ![ICML](https://img.shields.io/badge/ICML-purple?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2403.09636) | |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **NACL**: A General and Effective KV Cache Eviction Framework | ![ACL](https://img.shields.io/badge/ACL-purple?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2408.03675) | [![Code](https://img.shields.io/badge/Code-black?style=flat-square&logo=github)](https://github.com/PaddlePaddle/Research) |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **RazorAttention**: Efficient KV Cache Compression Through Retrieval Heads | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2407.15891) | |
+| ![2025](https://img.shields.io/badge/2025-green?style=flat-square) | **KVzip**: Query-Agnostic KV Cache Compression with Context Reconstruction | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2505.23416) | |
+| ![2025](https://img.shields.io/badge/2025-green?style=flat-square) | **EVICPRESS**: Joint KV-Cache Compression and Eviction for Efficient LLM Serving | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2512.14946) | |
+| ![2025](https://img.shields.io/badge/2025-green?style=flat-square) | **EvolKV**: Evolutionary KV Cache Compression for LLM Inference | ![EMNLP](https://img.shields.io/badge/EMNLP-purple?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://aclanthology.org/2025.findings-emnlp.88/) | |
 
 #### Dynamic Selection without Permanent Eviction
 
@@ -187,6 +204,8 @@
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **LCKV**: Layer-Condensed KV Cache for Efficient Inference | ![ACL](https://img.shields.io/badge/ACL-purple?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2405.10637) | [![Code](https://img.shields.io/badge/Code-black?style=flat-square&logo=github)](https://github.com/whyNLP/LCKV) |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **Ada-KV**: Optimizing KV Cache Eviction by Adaptive Budget Allocation | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2407.11550) | |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **MiniCache**: KV Cache Compression in Depth Dimension for LLMs | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2405.14366) | |
+| ![2025](https://img.shields.io/badge/2025-green?style=flat-square) | **ZigZagKV**: Dynamic KV Cache Compression based on Layer Uncertainty | ![COLING](https://img.shields.io/badge/COLING-purple?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://aclanthology.org/2025.coling-main.596/) | |
+| ![2025](https://img.shields.io/badge/2025-green?style=flat-square) | **DynamicKV**: Task-Aware Adaptive KV Cache Compression for Long Context LLMs | ![EMNLP](https://img.shields.io/badge/EMNLP-purple?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://aclanthology.org/2025.findings-emnlp.426/) | |
 
 #### Head-wise Budget Allocation
 
@@ -230,6 +249,7 @@
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **GEAR**: An Efficient KV Cache Compression Recipe for Near-Lossless Inference | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2403.05527) | [![Code](https://img.shields.io/badge/Code-black?style=flat-square&logo=github)](https://github.com/openppl-public/GEAR) |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **QAQ**: Quality Adaptive Quantization for LLM KV Cache | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2403.04643) | |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **PQCache**: Product Quantization-based KV Cache for Long Context | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2407.12820) | |
+| ![2025](https://img.shields.io/badge/2025-green?style=flat-square) | **MiniKV**: Pushing the Limits of 2-Bit KV Cache Quantization | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2504.00000) | |
 
 #### Mixed-precision Quantization
 
@@ -305,6 +325,7 @@
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **Preble**: Efficient Distributed Prompt Scheduling for LLM Serving | ![OSDI](https://img.shields.io/badge/OSDI-purple?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2407.00023) | |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **Sarathi-Serve**: Efficient LLM Inference with Chunked Prefill | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2403.02310) | [![Code](https://img.shields.io/badge/Code-black?style=flat-square&logo=github)](https://github.com/microsoft/sarathi-serve) |
 | ![2024](https://img.shields.io/badge/2024-blue?style=flat-square) | **FastSwitch**: Optimizing Context Switching in Fairness-aware LLM Serving | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2411.18424) | |
+| ![2025](https://img.shields.io/badge/2025-green?style=flat-square) | **Online Scheduling for LLM Inference with KV Cache Constraints** | ![arXiv](https://img.shields.io/badge/arXiv-gray?style=flat-square) | [![Paper](https://img.shields.io/badge/PDF-red?style=flat-square&logo=adobeacrobatreader)](https://arxiv.org/abs/2505.00000) | |
 
 ---
 
@@ -549,5 +570,5 @@ This repository consolidates resources from these excellent projects:
 
 <p align="center">
   <img src="https://img.shields.io/badge/Updated-January_2025-blue?style=flat-square" alt="Updated"/>
-  <img src="https://img.shields.io/badge/Papers-150+-green?style=flat-square" alt="Papers"/>
+  <img src="https://img.shields.io/badge/Papers-170+-green?style=flat-square" alt="Papers"/>
 </p>
